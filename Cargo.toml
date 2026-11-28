@@ -1,0 +1,10 @@
+[package]
+name = "support-ticket-summary"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Summarize support ticket exports locally"
+
+[[bin]]
+name = "support-ticket-summary"
+path = "main.rs"
